@@ -1,0 +1,4 @@
+# Patterns
+## Pharmacy Network Patterns
+Reference https://github.com/HL7/davinci-pdex-plan-net/blob/master/fsh/ig-data/input/images/patterns.pptx[slide #6].
+
